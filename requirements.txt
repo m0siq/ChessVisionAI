@@ -1,0 +1,27 @@
+# ============================================================
+# ChessVision AI Assistant — Requirements
+# Proyecto de Máster en IA & Big Data
+# ============================================================
+
+# --- Visión artificial ---
+ultralytics>=8.0.0          # YOLOv8 — detección de piezas (modo webcam)
+opencv-python>=4.8.0        # Procesamiento de imagen, webcam, template matching
+mss>=9.0.0                  # Captura de pantalla multiplataforma (<10ms/frame)
+Pillow>=9.5.0               # Manipulación auxiliar de imágenes
+numpy>=1.24.0               # Operaciones matriciales
+
+# --- Ajedrez y motor ---
+python-chess>=1.999         # Lógica ajedrez, FEN, SAN, validación
+stockfish>=3.28.0           # Wrapper Python para Stockfish UCI
+
+# --- Interfaz gráfica ---
+PyQt6>=6.5.0                # Ventana HUD always-on-top con overlay transparente
+
+# --- Utilidades ---
+PyYAML>=6.0                 # Configuración centralizada (config.yaml)
+loguru>=0.7.0               # Logging estructurado
+rich>=13.0.0                # Output de consola mejorado
+
+# --- Desarrollo y tests ---
+pytest>=7.4.0
+black>=23.0.0

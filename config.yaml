@@ -1,0 +1,46 @@
+# ============================================================
+# ChessVision AI Assistant — Configuración Global
+# ============================================================
+
+mode: screen              # "screen" | "webcam"
+
+capture:
+  fps_target: 30
+  board_region: auto      # "auto" | [x, y, w, h]
+  site_theme: generic     # "chess_com" | "lichess" | "generic"
+  camera_index: 0
+
+detection:
+  screen_threshold: 0.75  # Umbral mínimo de template matching
+  yolo_confidence: 0.50
+  yolo_iou: 0.45
+  model_path: models/chess_yolov8.pt
+
+stockfish:
+  path: null              # null = auto-detect desde PATH
+  analysis_time: 0.5      # Segundos por jugada (tiempo real)
+  deep_analysis_time: 3.0 # Segundos al pausar el análisis
+  depth: 18
+  multipv: 3              # Número de jugadas alternativas a mostrar
+  threads: 2
+  hash_mb: 256
+  skill_level: 20         # 0 = muy débil, 20 = máximo (Magnus)
+
+board:
+  perspective: auto       # "auto" | "white" | "black"
+  castling: KQkq          # Derechos de enroque por defecto
+  debounce_ms: 300        # Espera antes de enviar nuevo FEN al motor
+
+ui:
+  hud_position: right     # "right" | "left"
+  show_arrows: true
+  arrow_opacity: 0.75
+  always_on_top: true
+  dark_mode: true
+  hud_x: null             # null = posición automática
+  hud_y: null
+
+logging:
+  level: INFO
+  metrics_file: logs/metrics.csv
+  show_debug_overlay: false
